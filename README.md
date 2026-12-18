@@ -1,37 +1,22 @@
-<!-- List Of Websites-->
-[reddit]: https://www.reddit.com/user/hatsu27
-[github]: https://www.github.com/IlhamSetiawan
-[gmail]: mailto:ilhamsetiawan2000@gmail.com
+# Hi, I'm Ilham Adi Setiawan 👋
 
-<p align="center">
-  <img alt="IlhamSetiawan's Github Stats" src="https://github-readme-stats.vercel.app/api?username=IlhamSetiawan&show_icons=true&include_all_commits=true&hide_border=true" />
-</p>
+DevOps Engineer in Jakarta, Indonesia. I look after GitLab CI/CD pipelines, Kubernetes clusters and Linux servers on AWS. I worked as a penetration tester before moving to DevOps, so I like to add security checks early.
 
-### Hi there, I'm Ilham Setiawan 👋
+Outside work I maintain packages for openSUSE.
 
-I'm a Information Systems Student, Cloud & Linux Enthusiast!
-- 🌱 I’m currently learning 'kubernetes And Python'
+[Blog](https://ilhamset.id) · [LinkedIn](https://www.linkedin.com/in/ilhamset/) · [openSUSE Build Service](https://build.opensuse.org/users/ilhamset) · [Email](mailto:me@ilhamset.id)
 
+## Open source
 
+- **openSUSE package maintainer**: [Luxury Yacht](https://github.com/luxury-yacht/app), [TideMail](https://github.com/allisonhere/tidemail), [High Tide](https://github.com/Nokse22/high-tide), LazySQL, and Python libraries such as python-tidalapi ([all packages](https://build.opensuse.org/users/ilhamset))
+- **Speaker at openSUSE.Asia Summit 2026**: Running Database Migrations Safely in Kubernetes ([slides](https://opensuse.github.io/slides/presentations/opensuse-asia-summit-2026-running-database-migrations-safely-in-kuberne-ilham-adi-setiawan.pdf))
 
+## Projects
 
-### Languages and Tools:
-[<img align="left" alt="VSCodium" width="27px" src="https://avatars.githubusercontent.com/u/40338071?s=48&v=4" />](https://www.google.com/search?&q=VSCodium)
-[<img align="left" alt="Bash" width="27px" src="https://raw.githubusercontent.com/odb/official-bash-logo/master/assets/Logos/Icons/SVG/128x128.svg" />](https://www.google.com/search?&q=Bash)
-[<img align="left" alt="Python" width="27px" src="https://raw.githubusercontent.com/PKief/vscode-material-icon-theme/master/icons/python.svg" />](https://www.google.com/search?&q=Python)
-[<img align="left" alt="Git" width="27px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />](https://www.google.com/search?&q=Git)
-[<img align="left" alt="GitHub" width="27px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />](https://www.google.com/search?&q=Github)
-[<img align="left" alt="Terminal" width="27px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />](https://www.google.com/search?&q=command+line+interface)
-[<img align="left" alt="Kubernetes" width="27px" src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.png" />](https://www.google.com/search?&q=Kubernetes)
-[<img align="left" alt="Keda" width="27px" src="https://avatars.githubusercontent.com/u/49917779?s=48&v=4" />](https://www.google.com/search?&q=keda)
-[<img align="left" alt="Keda" width="27px" src="https://avatars.githubusercontent.com/u/5429470?s=200&v=4" />](https://www.google.com/search?&q=Docker)
+- **[kanatest-web](https://github.com/ilhamsetiawan/kanatest-web)**: Japanese kana flashcards that work offline in the browser ([try it](https://kana.ilhamset.id))
+- **[luxury-yacht-bin](https://github.com/ilhamsetiawan/luxury-yacht-bin)**: PKGBUILD for installing Luxury Yacht, a Kubernetes desktop app, on Arch Linux
+- **[GitOps for Kubernetes](https://gitlab.com/ilhamsetiawan/tugas-akhir)**: undergraduate thesis on canary releases and automatic rollback with Argo CD and Argo Rollouts
 
+## Tools
 
-
-
-
-<br />
-<br />
-
-
-
+GitLab CI/CD · Docker · Harbor · Kubernetes · Rancher · AWS · Azure · Trivy · Prometheus · Grafana · Linux · Python · Bash · PostgreSQL
